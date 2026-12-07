@@ -1,0 +1,323 @@
+/* Bộ chọn toàn thể (*) */
+* {
+  box-sizing: border-box;
+}
+
+/* Kế thừa định dạng từ body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #334155;
+  background-color: #f4f6f5;
+  margin: 0;
+  padding: 20px 12px;
+}
+
+/* Tiêu đề chính h1 với !important và màu RGB theo ngày sinh 16/05/2009 */
+h1 {
+  color: rgb(130, 130, 150) !important;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 10px 0 24px;
+  letter-spacing: 0.5px;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* Mô hình hộp (Box Model) cho từng mục */
+.box_huy {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 22px 26px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Bộ chọn con trực tiếp (>) */
+.box_huy > h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  font-size: 19px;
+  color: #1e293b;
+  border-bottom: 2px solid rgb(130, 130, 150);
+}
+
+/* Phần 1: Giới thiệu */
+.avatar-wrap {
+  text-align: center;
+  margin: 14px 0 18px;
+}
+
+.avatar-img {
+  width: 120px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+}
+
+.highlight-text {
+  color: rgb(95, 95, 120);
+  font-weight: 600;
+}
+
+.note-text {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: -6px;
+}
+
+.sub-desc {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.inline-logo {
+  height: 18px;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+
+/* Bộ chọn thuộc tính cho liên kết */
+a[href^="http"] {
+  color: #15803d;
+  text-decoration: none;
+}
+
+a[href^="http"]:hover {
+  text-decoration: underline;
+}
+
+/* Phần 2: Danh sách */
+.sub-heading {
+  font-weight: 700;
+  color: #1e293b;
+  margin: 14px 0 6px;
+}
+
+.tech-list,
+.goal-list {
+  margin-top: 4px;
+  margin-bottom: 14px;
+  padding-left: 24px;
+}
+
+.tech-list ul {
+  list-style-type: circle;
+  margin-top: 4px;
+  margin-bottom: 6px;
+}
+
+.term-list {
+  margin: 6px 0 0;
+  padding-left: 16px;
+}
+
+.term-list dt {
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 8px;
+}
+
+.term-list dd {
+  margin-left: 18px;
+  color: #475569;
+}
+
+/* Phần 3: Bảng thời khóa biểu */
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 13.5px;
+}
+
+.schedule-table caption {
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
+  font-size: 14.5px;
+}
+
+.schedule-table th {
+  background-color: rgb(130, 130, 150);
+  color: #ffffff;
+  padding: 9px 8px;
+  border: 1px solid #cbd5e1;
+  text-align: center;
+}
+
+.schedule-table td {
+  border: 1px solid #cbd5e1;
+  padding: 8px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.session-cell {
+  font-weight: 700;
+  color: #1e293b;
+  background-color: #f8fafc;
+  width: 80px;
+}
+
+/* Phần 4: Đa phương tiện */
+.media-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.media-item {
+  flex: 1 1 320px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.media-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0 0 8px;
+}
+
+.media-item video,
+.media-item iframe {
+  width: 100%;
+  height: 210px;
+  border: none;
+  border-radius: 4px;
+  background-color: #000;
+}
+
+.audio-box {
+  margin-top: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.audio-box audio {
+  width: 100%;
+}
+
+/* Phần 5: Form liên hệ */
+.contact-form fieldset {
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 16px 20px;
+}
+
+.contact-form legend {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #334155;
+  padding: 0 8px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group > label,
+.group-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.inline-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inline-group > label {
+  margin-bottom: 0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 13.5px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  max-width: 420px;
+}
+
+input[type="number"] {
+  width: 75px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.option-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-right: 16px;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: rgb(130, 130, 150);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  opacity: 0.92;
+}
+
+/* Quay về đầu trang */
+.site-footer {
+  text-align: center;
+  margin: 12px 0 24px;
+}
+
+.back-to-top {
+  color: #2563eb;
+  font-size: 13.5px;
+  text-decoration: none;
+}
+
+.back-to-top:hover {
+  text-decoration: underline;
+}
